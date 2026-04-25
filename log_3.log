@@ -1,0 +1,4 @@
+<built-in method now of type object at 0x00007FF98C5D8270> - hello_world - args: () - kwargs: {} - result: Hello World
+<built-in method now of type object at 0x00007FF98C5D8270> - summator - args: (2, 2) - kwargs: {} - result: 4
+<built-in method now of type object at 0x00007FF98C5D8270> - div - args: (6, 2) - kwargs: {} - result: 3.0
+<built-in method now of type object at 0x00007FF98C5D8270> - summator - args: (4.3,) - kwargs: {'b': 2.2} - result: 6.5

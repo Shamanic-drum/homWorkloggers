@@ -1,0 +1,21 @@
+<built-in method now of type object at 0x00007FF98C5D8270> - calculate_average - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: 3.0
+<built-in method now of type object at 0x00007FF98C5D8270> - find_max - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: 5
+<built-in method now of type object at 0x00007FF98C5D8270> - process_data - args: ([1, 2, 3, 4, 5], 3) - kwargs: {} - result: [3, 6, 9, 12, 15]
+<built-in method now of type object at 0x00007FF98C5D8270> - calculate_average - args: ([10, 20, 30, 40, 50],) - kwargs: {} - result: 30.0
+<built-in method now of type object at 0x00007FF98C5D8270> - find_max - args: ([100, 200, 50, 300, 150],) - kwargs: {} - result: 300
+<built-in method now of type object at 0x00007FF98C5D8270> - process_data - args: ([1, 2, 3],) - kwargs: {'multiplier': 5} - result: [5, 10, 15]
+<built-in method now of type object at 0x00007FF98C5D8270> - process_data - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: [2, 4, 6, 8, 10]
+<built-in method now of type object at 0x00007FF98C5D8270> - calculate_average - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: 3.0
+<built-in method now of type object at 0x00007FF98C5D8270> - find_max - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: 5
+<built-in method now of type object at 0x00007FF98C5D8270> - process_data - args: ([1, 2, 3, 4, 5], 3) - kwargs: {} - result: [3, 6, 9, 12, 15]
+<built-in method now of type object at 0x00007FF98C5D8270> - calculate_average - args: ([10, 20, 30, 40, 50],) - kwargs: {} - result: 30.0
+<built-in method now of type object at 0x00007FF98C5D8270> - find_max - args: ([100, 200, 50, 300, 150],) - kwargs: {} - result: 300
+<built-in method now of type object at 0x00007FF98C5D8270> - process_data - args: ([1, 2, 3],) - kwargs: {'multiplier': 5} - result: [5, 10, 15]
+<built-in method now of type object at 0x00007FF98C5D8270> - process_data - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: [2, 4, 6, 8, 10]
+2026-04-25 17:31:44.804148 - calculate_average - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: 3.0
+2026-04-25 17:31:44.805079 - find_max - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: 5
+2026-04-25 17:31:44.806632 - process_data - args: ([1, 2, 3, 4, 5], 3) - kwargs: {} - result: [3, 6, 9, 12, 15]
+2026-04-25 17:31:44.807639 - calculate_average - args: ([10, 20, 30, 40, 50],) - kwargs: {} - result: 30.0
+2026-04-25 17:31:44.808345 - find_max - args: ([100, 200, 50, 300, 150],) - kwargs: {} - result: 300
+2026-04-25 17:31:44.808922 - process_data - args: ([1, 2, 3],) - kwargs: {'multiplier': 5} - result: [5, 10, 15]
+2026-04-25 17:31:44.809395 - process_data - args: ([1, 2, 3, 4, 5],) - kwargs: {} - result: [2, 4, 6, 8, 10]
